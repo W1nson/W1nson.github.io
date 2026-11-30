@@ -1,0 +1,18 @@
+<div class="sel-pubs">
+{% for key in site.data.home.featured %}
+{% assign p = site.data.publications | where: "key", key | first %}
+{% if p %}
+{% assign thumb_path = "/images/pubs/" | append: p.thumb %}
+{% assign has_thumb = site.static_files | where: "path", thumb_path | size %}
+<div class="sel-pub">
+{% if has_thumb > 0 %}<a class="sel-pub__img" href="{{ p.links[0].url }}"><img src="{{ base_path }}{{ thumb_path }}" alt="{{ p.title | split: ':' | first }} figure" loading="lazy"></a>{% endif %}
+<div class="sel-pub__text">
+<a class="sel-pub__title" href="{{ p.links[0].url }}">{{ p.title }}</a><br>
+<span class="sel-pub__authors">{{ p.authors | replace: "Winson Chen", "<strong>Winson Chen</strong>" }}</span><br>
+<em>{{ p.venue }}</em>{% for l in p.links %} · <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+</div>
+</div>
+{% endif %}
+{% endfor %}
+</div>
+<p class="sel-pubs__more"><a href="{{ base_path }}/publications/">Full list of publications</a></p>

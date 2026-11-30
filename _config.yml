@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Winson Chen"
 title_separator          : "-"
 name                     : &name "Winson Chen"
-description              : &description "Winson Chen is a PhD student in Computer Science at the University of Minnesota, Twin Cities, working on AI agents, AI4Science, and computer vision."
+description              : &description "Winson Chen is a PhD student in Computer Science at the University of Minnesota, Twin Cities, working on LLM agents, multi-agent systems, agentic reinforcement learning for code generation, and AI for Science."
 url                      : https://w1nson.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "w1nson/w1nson.github.io"
@@ -108,7 +108,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "winson-chen-75aab71b8/"
+  linkedin         : "winson-chenbiz"
   orcid            : #"http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :
@@ -129,6 +129,14 @@ include:
   - _pages
   - files
 exclude:
+  - scripts
+  - markdown_generator
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - docker-compose.yaml
+  - CONTRIBUTING.md
+  - vendor
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

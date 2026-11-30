@@ -1,0 +1,6 @@
+# Papers listed under "Selected Publications" on the home page (keys from _data/publications.yml).
+featured:
+  - stitchcuda
+  - beyond-code-pairs
+  - infantagent-next
+  - qfoldagent

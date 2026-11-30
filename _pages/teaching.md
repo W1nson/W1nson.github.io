@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-**Teaching Assistant** \\
+**Tutor** \\
 University of Minnesota, Twin Cities \\
 Spring 2026 \\
 List of Courses: 
