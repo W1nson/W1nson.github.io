@@ -3,6 +3,17 @@
 # If the thumb file is missing, the card shows a plain venue tile instead.
 # first_author: true adds the "First author" badge and keeps the paper under the First-author filter.
 
+- key: cudahercules
+  year: 2027
+  venue: ICLR 2027
+  title: "CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs"
+  authors: "Shiyang Li, Zijian Zhang, Guangyan Sun, Yuebo Luo, Winson Chen, Yanzhi Wang, Mingyi Hong, Caiwen Ding"
+  tldr: "Benchmarks how close LLM-generated CUDA gets to expert performance on real GPU applications across three GPU generations: models produced valid solutions for only 3 of 10 end-to-end applications, and the fastest reached 74% of expert speed."
+  thumb: cudahercules.png
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2605.08467
+
 - key: lumi-agent
   year: 2026
   venue: GLSVLSI 2026
@@ -39,17 +50,6 @@
       url: https://arxiv.org/abs/2603.02637
     - name: Code
       url: https://github.com/UMN-APEX-Lab/StitchCUDA
-
-- key: cudahercules
-  year: 2026
-  venue: arXiv 2026
-  title: "CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs"
-  authors: "Shiyang Li, Zijian Zhang, Guangyan Sun, Yuebo Luo, Winson Chen, Yanzhi Wang, Mingyi Hong, Caiwen Ding"
-  tldr: "A benchmark of hardware-aware, expert-level CUDA optimization tasks for LLMs."
-  thumb: cudahercules.png
-  links:
-    - name: arXiv
-      url: https://arxiv.org/abs/2605.08467
 
 - key: beyond-code-pairs
   year: 2026

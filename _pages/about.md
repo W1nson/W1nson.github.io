@@ -20,6 +20,8 @@ Previously, I was advised by Prof. [Eric Xin Wang](https://eric-xw.github.io/) a
 # 🗞️ Recent News
 <div class="news-box" markdown="1">
 
+- **[12/2026]** *CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs* got accepted to [ICLR 2027](https://arxiv.org/abs/2605.08467)!
+
 - **[07/2026]** First-author preprint *QFoldAgent: An Autonomous Quantum Optimization Multi-Agent System for Protein Structure Prediction* is on [arXiv](https://arxiv.org/abs/2607.22549)!
 
 - **[06/2026]** *Lumi Agent: Autonomous Lumerical FDTD Simulation for Photonic Waveguide Experiments* got accepted to [GLSVLSI 2026](https://dl.acm.org/doi/abs/10.1145/3787109.3816402)!
